@@ -32,7 +32,7 @@ function showMode(mode) {
 //   return data;
 // }
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "";
 
 async function api(url, options = {}) {
   const response = await fetch(`${API_BASE}${url}`, {
